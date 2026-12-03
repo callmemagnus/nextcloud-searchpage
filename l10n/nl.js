@@ -1,6 +1,7 @@
 OC.L10N.register(
     "thesearchpage",
     {
+    "Apply" : "Toepassen",
     "Back" : "Terug",
     "Error saving settings" : "Fout bij opslaan van instellingen",
     "Filters" : "Filters",
@@ -9,6 +10,7 @@ OC.L10N.register(
     "No results" : "Geen resultaten",
     "Note:" : "Notitie:",
     "Provider" : "Provider",
+    "Remove" : "Verwijderen",
     "Save" : "Opslaan",
     "Saving…" : "Opslaan…",
     "Search" : "Zoeken",
