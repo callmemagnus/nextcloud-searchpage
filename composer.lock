@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "19dffc4cdae58754d3376102c942f9f2",
+    "content-hash": "37996f58af2a95b0392a89549671c580",
     "packages": [],
     "packages-dev": [
         {
@@ -989,20 +989,20 @@
         },
         {
             "name": "psalm/phar",
-            "version": "4.30.0",
+            "version": "7.24.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psalm/phar.git",
-                "reference": "33723713902e1345904a5c9064ef7848bee0d490"
+                "reference": "f831982630853c95d8ff2adb67941675a680cc55"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psalm/phar/zipball/33723713902e1345904a5c9064ef7848bee0d490",
-                "reference": "33723713902e1345904a5c9064ef7848bee0d490",
+                "url": "https://api.github.com/repos/psalm/phar/zipball/f831982630853c95d8ff2adb67941675a680cc55",
+                "reference": "f831982630853c95d8ff2adb67941675a680cc55",
                 "shasum": ""
             },
             "require": {
-                "php": "^7.1 || ^8.0"
+                "php": "^8.2"
             },
             "conflict": {
                 "vimeo/psalm": "*"
@@ -1018,9 +1018,9 @@
             "description": "Composer-based Psalm Phar",
             "support": {
                 "issues": "https://github.com/psalm/phar/issues",
-                "source": "https://github.com/psalm/phar/tree/4.30.0"
+                "source": "https://github.com/psalm/phar/tree/7.24.1"
             },
-            "time": "2022-11-06T20:41:58+00:00"
+            "time": "2026-11-30T00:52:12+00:00"
         },
         {
             "name": "psr/clock",
@@ -2400,5 +2400,5 @@
     "platform-overrides": {
         "php": "8.3"
     },
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }
