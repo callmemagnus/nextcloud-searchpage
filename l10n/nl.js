@@ -3,8 +3,10 @@ OC.L10N.register(
     {
     "Apply" : "Toepassen",
     "Back" : "Terug",
+    "Clear" : "Wissen",
     "Error saving settings" : "Fout bij opslaan van instellingen",
     "Filters" : "Filters",
+    "Home" : "Home",
     "Move down" : "Omlaag verplaatsen",
     "Move up" : "Omhoog verplaatsen",
     "No results" : "Geen resultaten",
