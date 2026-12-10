@@ -1,6 +1,7 @@
 OC.L10N.register(
     "thesearchpage",
     {
+    "Back" : "Atpakaļ",
     "Filters" : "Filtri",
     "Move down" : "Pārvietot lejup",
     "Move up" : "Pārvietot augšup",
