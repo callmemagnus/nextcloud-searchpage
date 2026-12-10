@@ -2,6 +2,8 @@ OC.L10N.register(
     "thesearchpage",
     {
     "Apply" : "Primeni",
+    "Back" : "Nazad",
+    "Clear" : "Očisti",
     "Move down" : "Pomeri nadole",
     "Move up" : "Pomeri nagore",
     "No results" : "Nema rezultata",
