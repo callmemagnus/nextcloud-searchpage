@@ -10,6 +10,7 @@ OC.L10N.register(
     "Save" : "Gorde",
     "Search" : "Bilatu",
     "Search Page" : "Bilatu orria",
+    "Search results" : "Bilaketaren emaitzak",
     "Show only" : "Erakutsi soilik"
 },
 "nplurals=2; plural=(n != 1);");
