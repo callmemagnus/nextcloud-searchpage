@@ -74,13 +74,13 @@ OC.L10N.register(
     "Since" : "Alates",
     "The Search Page settings" : "Otsingulehe seadistused",
     "The following provider(s) were not available when settings were last saved: {providers}" : "Kui seadistused viimati salvestati, siis polnud saadaval järgnevaid otsinguteenuse pakkujaid: {providers}",
-    "The provider restrictions configured above (if any) will be enforced in the mini-search." : "Eespool seadistatud teenusepakkuja piirangud (kui need on olemas) rakenduvad miniootsingus.",
+    "The provider restrictions configured above (if any) will be enforced in the mini-search." : "Eespool seadistatud teenusepakkuja piirangud (kui need on olemas) rakenduvad miniotsingus.",
     "There was an error loading the providers." : "Teenusepakkujate laadimisel tekkis viga.",
     "Until" : "Kuni",
     "Use all" : "Kasuta kõiki",
     "User group" : "Kasutajagrupp",
     "When enabled, clicking the Nextcloud search button opens an inline search modal instead of the default search interface." : "Kui see valik on sisse lülitatud, avab Nextcloudi otsingunupule klõpsamine vaikimisi otsinguliidese asemel sisseehitatud otsingumooduli.",
     "When enabled, you can control which search providers are visible to specific user groups. By default, all providers are enabled for all groups." : "Selle eelistuse kasutamisel saad kontrollida missugused teenusepakkujad on kasutusel konkreetsetele kasutajagruppidele. Vaikimisi on kõik otsingud lubatud kõikidele gruppidele.",
-    "in {folder}" : "{folder} kaustas"
+    "in {folder}" : "„{folder}“ kaustas"
 },
 "nplurals=2; plural=(n != 1);");
