@@ -4,6 +4,7 @@ OC.L10N.register(
     "All providers" : "Hornitzaile guztiak",
     "Back" : "Itzuli",
     "Filters" : "Iragazkiak",
+    "Home" : "Hasiera",
     "No results" : "Emaitzarik ez",
     "Note:" : "Oharra:",
     "Provider" : "Hornitzailea",
