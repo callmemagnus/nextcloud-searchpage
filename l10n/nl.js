@@ -71,7 +71,7 @@ OC.L10N.register(
     "See only results for this provider" : "Alleen resultaten van deze provider bekijken",
     "Settings pages" : "Instellingenpagina's",
     "Settings saved successfully" : "Instellingen succesvol opgeslagen",
-    "Show only" : "Alleen tonen",
+    "Show only" : "Alleen weergeven",
     "Since" : "Vanaf",
     "The Search Page settings" : "Instellingen van The Search Page",
     "The following provider(s) were not available when settings were last saved: {providers}" : "De volgende provider(s) waren niet beschikbaar toen de instellingen het laatst werden opgeslagen: {providers}",

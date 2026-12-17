@@ -9,9 +9,12 @@ OC.L10N.register(
     "Note:" : "Oharra:",
     "Provider" : "Hornitzailea",
     "Save" : "Gorde",
+    "Saving…" : "Gordetzen…",
     "Search" : "Bilatu",
     "Search Page" : "Bilatu orria",
     "Search results" : "Bilaketaren emaitzak",
-    "Show only" : "Erakutsi soilik"
+    "Settings saved successfully" : "Ezarpenak behar bezala gorde dira",
+    "Show only" : "Erakutsi soilik",
+    "Since" : "Noiztik"
 },
 "nplurals=2; plural=(n != 1);");
