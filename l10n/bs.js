@@ -2,6 +2,8 @@ OC.L10N.register(
     "thesearchpage",
     {
     "Apply" : "Primijeni",
+    "Back" : "Nazad",
+    "Clear" : "Očisti",
     "Move down" : "Pomjeri dolje",
     "Move up" : "Pomjeri gore",
     "Remove" : "Ukloni",
