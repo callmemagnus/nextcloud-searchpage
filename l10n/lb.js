@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "Application" : "Applikatioun",
     "Apply" : "Uwenden",
+    "Back" : "Zréck",
     "Clear" : "Eidel maachen",
     "Everywhere" : "Iwwerall",
     "Experimental" : "Experimentell",
@@ -10,6 +11,8 @@ OC.L10N.register(
     "Filters" : "Filteren",
     "Home" : "Startsäit",
     "Loading…" : "Gëtt gelueden …",
+    "Move down" : "Erof réckelen",
+    "Move up" : "Erop réckelen",
     "Remove" : "Ewechhuelen",
     "Save" : "Späicheren",
     "Saving…" : "Späichert …",
