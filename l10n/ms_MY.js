@@ -3,7 +3,10 @@ OC.L10N.register(
     {
     "Apply" : "Guna",
     "Back" : "Kembali",
+    "Clear" : "Kosongkan",
     "Filters" : "Penapis",
+    "Move down" : "Alih ke bawah",
+    "Move up" : "Alih ke atas",
     "No results" : "Tiada hasil",
     "Save" : "Simpan",
     "Saving…" : "Menyimpan…",

@@ -1,0 +1,10 @@
+{ "translations": {
+    "Back" : "Terug",
+    "Clear" : "Maak skoon",
+    "Move down" : "Skuif af",
+    "Move up" : "Skuif op",
+    "Provider" : "Verskaffer",
+    "Save" : "Stoor",
+    "Search" : "Soek"
+},"pluralForm" :"nplurals=2; plural=(n != 1);"
+}

@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "Back" : "אחורה",
     "Filters" : "מסננים",
+    "Move up" : "הזזה למעלה",
     "No results" : "אין תוצאות",
     "Note:" : "הערה:",
     "Provider" : "ספק",
