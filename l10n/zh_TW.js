@@ -29,7 +29,7 @@ OC.L10N.register(
     "Everywhere" : "到處",
     "Experimental" : "實驗性",
     "Files:" : "檔案：",
-    "Filters" : "過濾",
+    "Filters" : "篩選",
     "Full search" : "完整搜尋",
     "Go to admin settings" : "前往管理員設定",
     "Higher values may result in slower response times, especially for providers with large datasets." : "值愈大，回應時間可能愈慢，尤其是資料集較大的提供者。",
