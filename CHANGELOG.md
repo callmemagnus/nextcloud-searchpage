@@ -1,5 +1,10 @@
 # Changelog
 
+## [v2.5.4](https://github.com/callmemagnus/nextcloud-searchpage/compare/v2.5.3...v2.5.4)
+
+- Update translations - Many thanks to the translators!
+- update dependencies
+
 ## [v2.5.3](https://github.com/callmemagnus/nextcloud-searchpage/compare/v2.5.2...v2.5.3)
 
 - update dependencies
